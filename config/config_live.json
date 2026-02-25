@@ -1,0 +1,20 @@
+{
+    "account": 87654321,
+    "password": "your_live_password",
+    "server": "ICMarketsSC-Live",
+    "telegram_token": "your_telegram_token",
+    "telegram_chat_id": "your_chat_id",
+    "risk_percent": 0.5,
+    "max_daily_loss": 3.0,
+    "symbols": [
+        "NAS100",
+        "US500",
+        "XAUUSD",
+        "XAGUSD"
+    ],
+    "timeframes": {
+        "trend": "M15",
+        "confirmation": "M5",
+        "entry": "M1"
+    }
+}

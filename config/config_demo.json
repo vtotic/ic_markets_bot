@@ -1,0 +1,22 @@
+{
+    "account": 52757977,
+    "password": "lUZc5WpC$t1Gmp",
+    "server": "ICMarketsSC-Demo",
+    "telegram_token": "8575836113:AAFa8bi7Mjla9L9Faqk4e9wEzww9-l_AWuA",
+    "telegram_chat_id": 1385914494,
+    "risk_percent": 1.0,
+    "max_daily_loss": 5.0,
+    "symbols": [
+        "USTEC",
+        "US500",
+        "XAUUSD",
+        "XAGUSD",
+        "EURUSD",
+        "USDCAD"
+    ],
+    "timeframes": {
+        "trend": "M15",
+        "confirmation": "M5",
+        "entry": "M1"
+    }
+}

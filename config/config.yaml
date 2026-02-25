@@ -1,0 +1,38 @@
+# IC Markets Trading Bot Configuration
+
+# Connection Settings
+account: 12345678
+password: "your_password"
+server: "ICMarketsSC-Demo"
+
+# Notifications
+telegram_token: "your_telegram_token"
+telegram_chat_id: "your_chat_id"
+
+# Risk Management
+balance: 10000.0
+risk_percent: 1.0
+max_daily_loss: 5.0
+
+# Trading Parameters
+symbols:
+  - "USTEC"
+  - "US500"
+  - "XAUUSD"
+  - "XAGUSD"
+  - "EURUSD"
+  - "USDCAD"
+
+timeframes:
+  trend: "M15"
+  confirmation: "M5"
+  entry: "M1"
+
+# Feature Toggles
+ml_enabled: true
+forecast_enabled: true
+pyramiding: true
+
+# Strategy Settings
+ml_threshold: 0.65
+forecast_threshold: 0.60

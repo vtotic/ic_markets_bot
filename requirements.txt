@@ -1,0 +1,12 @@
+MetaTrader5
+pandas
+pandas_ta
+numpy
+scikit-learn
+xgboost
+python-telegram-bot
+requests
+beautifulsoup4
+python-dotenv
+matplotlib
+tabulate
